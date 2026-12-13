@@ -1,1 +1,1 @@
-# Typescript todo list 
+# Typescript todo list app 
